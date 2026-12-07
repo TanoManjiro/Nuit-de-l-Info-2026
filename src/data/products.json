@@ -1,0 +1,366 @@
+{
+  "source": "Fiches decathlon.fr relevées le 2026-12-04 (prix et promotions de ce jour).",
+  "products": [
+    {
+      "id": "planche-mid-length-7-4",
+      "ref": "8810718",
+      "name": "Planche de surf 7'4\" mid-length 46L, 900 blanc",
+      "shortName": "Mid-length 7'4\" 46L",
+      "brand": "DECATHLON",
+      "seller": "Decathlon",
+      "url": "https://www.decathlon.fr/p/planche-de-surf-7-4-mid-length-46l-900-blanc/348211/c4m8810718",
+      "image": "https://contents.mediadecathlon.com/p2683049/k$7b3ea86d9c7ec0441155503bf1c68a28/picture.jpg",
+      "breadcrumb": ["Surf et Plage", "Planches de Surf", "Surfs Fish et Mid Length"],
+      "kind": "board",
+      "complexity": "technical",
+      "levels": ["expert"],
+      "price": { "current": 319.99, "initial": 399.99, "unitPrice": null, "promo": "Dès le 29/09/2026 et jusqu'à épuisement du stock" },
+      "rating": { "average": 4.45, "count": 11 },
+      "availability": "Dernières quantités",
+      "colors": [{ "name": "blanc", "image": null }],
+      "sizes": [],
+      "sizeAdvice": null,
+      "tagline": "Cette planche de surf mid-length de 46L s'adapte à tous types de conditions. Offre aisance et performance aux surfeurs de 70 à 95 kg pour carver dans les vagues puissantes. Leash/ailerons non inclus.",
+      "benefits": [
+        { "title": "Facilité de déplacement", "text": "Volume de 46L et dimensions qui facilitent la rame et le take off." },
+        { "title": "Accroche", "text": "Shape allongé avec des rails affinés. Arrière en roundpin tail." },
+        { "title": "Solidité", "text": "Stratification en résine époxy, latte en bois de 5 mm." }
+      ],
+      "highlights": [
+        { "title": "Glisser avec style", "text": "De longues courbes en 2+1, ou une planche plus joueuse en twin." },
+        { "title": "Une planche passe-partout", "text": "Aussi efficace sur des pointbreaks puissants que sur des beachbreaks creux." }
+      ],
+      "details": [
+        { "title": "Programme", "text": "Montée en 2+1, elle carve dans tous types de vagues et brille sur les point breaks puissants à long mur, jusqu'à 2,50 m. En twin, elle devient plus joueuse avec un peu moins de drive dans le creux." },
+        { "title": "Dimensions", "text": "7'4 x 21\" 1/4 x 2\" 3/4, soit 224 x 54 x 7 cm. Volume 46 L. Poids 4,5 kg sans ailerons." },
+        { "title": "Shape", "text": "Co-création avec Jeremy Smith (Hendaye). Outline élancé, cuillère à l'avant pour le take off dans le creux, double concave sur les trois quarts arrière pour la maniabilité, rails en bevel." },
+        { "title": "Construction", "text": "Noyau EPS 30 kg/m³, résine époxy et fibre de verre. Dessus : 2 couches 6 oz + 1 couche 4 oz. Dessous : 1 couche 6 oz, renfort des boîtiers en 4 oz. Latte en paulownia de 5 mm." },
+        { "title": "Pourquoi l'EPS / époxy", "text": "L'époxy résiste mieux aux chocs que le polyester, la planche est plus réactive et plus rapide, et l'EPS flotte mieux à volume égal." },
+        { "title": "Ailerons", "text": "Livrée sans ailerons. Vagues puissantes et plus de 70 kg : 2+1 avec un central 7\" et des sides 4\". Petites vagues : single ou twin, idéalement avec des keels." },
+        { "title": "Emballage", "text": "Étui Flexi Hex® en nid d'abeille dans un carton résistant, réutilisable dans ta housse pour voyager." }
+      ],
+      "specs": [
+        { "label": "Niveau de pratique", "value": "Expert" },
+        { "label": "Poids du sportif", "value": "70 à 95 kg (max. 100 kg)" },
+        { "label": "Longueur", "value": "7'4\" (224 cm)" },
+        { "label": "Largeur × épaisseur", "value": "54 × 7 cm" },
+        { "label": "Volume", "value": "46 L" },
+        { "label": "Poids", "value": "4,5 kg sans ailerons" },
+        { "label": "Shape", "value": "Mid length, roundpin tail" },
+        { "label": "Boîtiers d'ailerons", "value": "US box + FCS (2+1)" },
+        { "label": "Leash", "value": "Compatible leash" },
+        { "label": "Poignée", "value": "Sans poignée" }
+      ],
+      "composition": [
+        { "part": "Planche", "materials": [
+          { "name": "Polystyrène (EPS)", "percent": 50 },
+          { "name": "Fibre de verre", "percent": 25 },
+          { "name": "Résine époxy", "percent": 15 },
+          { "name": "Bois", "percent": 10 }
+        ] }
+      ],
+      "care": {
+        "storage": "Transporter et stocker dans une housse. Éviter les fortes chaleurs (voiture, plein soleil) : la résine est sensible aux UV.",
+        "washing": "Rincer à l'eau claire après usage."
+      },
+      "precautions": "Sur un spot que tu ne connais pas, demande conseil aux MNS ou aux habitués et respecte les priorités à l'eau.",
+      "warranty": "2 ans, hors casse en deux et chocs",
+      "returns": "Retours et échanges jusqu'à 365 jours (Compte Fidélité)",
+      "waterTempC": null,
+      "riderWeightKg": { "min": 70, "max": 95 },
+      "naturalShare": null,
+      "relatedIds": ["wax-eau-froide", "combinaison-900-5-4-cagoule", "boite-wax-peigne"]
+    },
+    {
+      "id": "wax-eau-froide",
+      "ref": "8562925",
+      "name": "Surf wax d'origine naturelle pour eau froide de 10 à 18 °C",
+      "shortName": "Wax eau froide 10–18 °C",
+      "brand": "DECATHLON",
+      "seller": "Decathlon",
+      "url": "https://www.decathlon.fr/p/surf-wax-d-origine-naturelle-pour-eau-froide-de-10-a-18-degc/310558/c227c192m8562925",
+      "image": "https://contents.mediadecathlon.com/p3065808/k$0039a3131a73af5a0af86997123a4c89/picture.jpg",
+      "breadcrumb": ["Bodyboard", "Accessoires de bodyboard", "Wax bodyboard"],
+      "kind": "wax",
+      "complexity": "simple",
+      "levels": ["tous niveaux"],
+      "price": { "current": 2.99, "initial": null, "unitPrice": "37,38 €/kg", "promo": null },
+      "rating": { "average": 4.56, "count": 341 },
+      "availability": "En stock",
+      "colors": [
+        { "name": "blanc ultra / vert aquamarine", "image": "https://contents.mediadecathlon.com/p3065808/k$0039a3131a73af5a0af86997123a4c89/picture.jpg" },
+        { "name": "blanc ultra / marron cuivré", "image": "https://contents.mediadecathlon.com/p3065815/k$705ae4fdd6894c26087ef24e17f18c40/picture.jpg" },
+        { "name": "blanc ultra / bleu gris", "image": "https://contents.mediadecathlon.com/p3065812/k$41a4dce9ba589e805cceb2dd56a7a9f8/picture.jpg" }
+      ],
+      "sizes": [],
+      "sizeAdvice": null,
+      "tagline": "Une wax à base de 100 % d'ingrédients naturels pour ne pas glisser sur ta planche, toute la session.",
+      "benefits": [
+        { "title": "Polyvalence", "text": "Utilisable sur planche de surf comme sur bodyboard." },
+        { "title": "100 % naturelle", "text": "Huile, cire d'abeille, carbonate de calcium, résine et cellulose. Sans parfum." },
+        { "title": "Eau froide", "text": "Formulée pour une eau entre 10 et 18 °C." }
+      ],
+      "highlights": [],
+      "details": [
+        { "title": "Choisir sa température", "text": "Regarde l'eau et l'air. Eau fraîche mais air chaud (eau 18 °C, air 30 °C) : prends la wax de la plage au-dessus, sinon elle risque d'être trop molle, surtout si elle a chauffé dans la voiture." },
+        { "title": "Formule essentialisée", "text": "Sans parfum, uniquement les ingrédients essentiels." },
+        { "title": "Engagement qualité", "text": "Plus de 1 000 substances controversées exclues par Decathlon, au-delà de ce qu'impose la réglementation." }
+      ],
+      "specs": [
+        { "label": "Niveau de pratique", "value": "Tous niveaux" },
+        { "label": "Température de l'eau", "value": "10 à 18 °C" },
+        { "label": "Application", "value": "À la main" },
+        { "label": "Poids", "value": "80 g (d'après le prix au kilo)" }
+      ],
+      "composition": [
+        { "part": "Ingrédients", "materials": [
+          { "name": "Huile", "percent": null },
+          { "name": "Cire d'abeille", "percent": null },
+          { "name": "Carbonate de calcium", "percent": null },
+          { "name": "Résine", "percent": null },
+          { "name": "Cellulose", "percent": null }
+        ] }
+      ],
+      "care": {
+        "storage": "Éviter le plein soleil et le grand froid, garder à température ambiante, idéalement dans une boîte à wax.",
+        "washing": null
+      },
+      "precautions": null,
+      "warranty": "2 ans",
+      "returns": "Retours et échanges jusqu'à 365 jours (Compte Fidélité)",
+      "waterTempC": { "min": 10, "max": 18 },
+      "riderWeightKg": null,
+      "naturalShare": { "percent": 100, "label": "d'ingrédients d'origine naturelle" },
+      "relatedIds": ["boite-wax-peigne", "planche-mid-length-7-4"]
+    },
+    {
+      "id": "boite-wax-peigne",
+      "ref": "8750911",
+      "name": "Boîte de rangement pour wax + peigne",
+      "shortName": "Boîte à wax + peigne",
+      "brand": "DECATHLON",
+      "seller": "Decathlon",
+      "url": "https://www.decathlon.fr/p/boite-de-rangement-pour-wax-peigne/119676/m8750911",
+      "image": "https://contents.mediadecathlon.com/p2401454/k$367a56dcb937397c44a6549720bdee01/picture.jpg",
+      "breadcrumb": ["Surf et Plage", "Accessoires de surf", "Wax surf"],
+      "kind": "accessory",
+      "complexity": "simple",
+      "levels": ["tous niveaux"],
+      "price": { "current": 4.99, "initial": null, "unitPrice": null, "promo": null },
+      "rating": { "average": 4.76, "count": 29 },
+      "availability": "Dernières quantités",
+      "colors": [],
+      "sizes": [],
+      "sizeAdvice": null,
+      "tagline": "Range deux pains de wax, ronds ou rectangulaires, avec une fermeture améliorée et un peigne à wax pour entretenir ta planche.",
+      "benefits": [
+        { "title": "Contenance", "text": "Accepte les pains en galet rond comme les modèles rectangulaires." },
+        { "title": "Facile à utiliser", "text": "Poussoir intégré pour décoller le pain de wax. Peigne intégré." }
+      ],
+      "highlights": [],
+      "details": [
+        { "title": "Contenance", "text": "2 pains de wax." }
+      ],
+      "specs": [
+        { "label": "Niveau de pratique", "value": "Tous niveaux" },
+        { "label": "Contenance", "value": "2 pains de wax" },
+        { "label": "Matière", "value": "Polypropylène" },
+        { "label": "Pliable", "value": "Non" }
+      ],
+      "composition": [
+        { "part": "Boîte", "materials": [{ "name": "Polypropylène", "percent": 100 }] }
+      ],
+      "care": {
+        "storage": "Ne laisse pas la wax ni la planche waxée au soleil : les chauffes répétées réduisent l'accroche. Évite le contact avec le sable.",
+        "washing": null
+      },
+      "precautions": null,
+      "warranty": "2 ans",
+      "returns": "Retours et échanges jusqu'à 365 jours (Compte Fidélité)",
+      "waterTempC": null,
+      "riderWeightKg": null,
+      "naturalShare": null,
+      "relatedIds": ["wax-eau-froide"]
+    },
+    {
+      "id": "combinaison-900-5-4-cagoule",
+      "ref": "8504155",
+      "name": "Combinaison de surf 900 néoprène 5/4 mm cagoule homme",
+      "shortName": "Combinaison 900 5/4 mm",
+      "brand": "DECATHLON",
+      "seller": "Decathlon",
+      "url": "https://www.decathlon.fr/p/combinaison-de-surf-900-neoprene-5-4-mm-cagoule-homme/302345/c382c382c80m8504155",
+      "image": "https://contents.mediadecathlon.com/p3142753/k$43e8da48d4592945f4b8341ad6dd34de/picture.jpg",
+      "breadcrumb": ["Surf et Plage", "Néoprènes surf", "Combinaisons néoprène homme"],
+      "kind": "wetsuit",
+      "complexity": "technical",
+      "levels": ["expert"],
+      "price": { "current": 199.99, "initial": 239.99, "unitPrice": null, "promo": "Du 06/11/2026 au 28/12/2026" },
+      "rating": { "average": 4.54, "count": 56 },
+      "availability": "En stock",
+      "colors": [{ "name": "noir fumé / marron acajou", "image": null }],
+      "sizes": ["XS", "S", "M", "MT", "L", "LT", "XL"],
+      "sizeAdvice": "Prends ta taille habituelle. Une combinaison se porte très ajustée, sans pli : serrée à sec, l'inconfort disparaît une fois mouillée.",
+      "tagline": "Une grande liberté de mouvement et une cagoule intégrée qui limite les entrées d'eau, pour les sessions d'hiver jusqu'à 3 h.",
+      "benefits": [
+        { "title": "Liberté de mouvement", "text": "Néoprène ultra extensible, coupe ergonomique, zip poitrine qui libère le dos." },
+        { "title": "Étanchéité", "text": "Néoprène 5 et 4 mm cousu, collé et galonné. À porter ajustée." },
+        { "title": "Moins d'irritations", "text": "Pièce d'aisance aux aisselles, renforts genoux." },
+        { "title": "Séchage rapide", "text": "Doublure intérieure à séchage rapide." },
+        { "title": "Facile à enfiler", "text": "Manchons aux poignets et chevilles pour passer mains et pieds." }
+      ],
+      "highlights": [
+        { "title": "Confort et séchage rapide", "text": "Doublure innovante et manchons qui facilitent l'enfilage." }
+      ],
+      "details": [
+        { "title": "Assemblage étanche", "text": "Coutures borgnes cousues et collées : le fil ne traverse pas le néoprène. En gamme 900, tout est galonné à l'intérieur, sans fil apparent." },
+        { "title": "Matériaux", "text": "100 % néoprène ultra extensible doublé textile. 5 mm sur le corps, 4 mm sur les bras et les jambes." },
+        { "title": "Zip poitrine et cagoule intégrée", "text": "Le zip poitrine libère les mouvements et ferme mieux qu'un zip dorsal ; curseur en inox contre le sel. La cagoule limite les entrées d'eau sur les longues sessions." },
+        { "title": "Réglages à une main", "text": "Zip et cagoule se règlent d'une main, même avec des gants." },
+        { "title": "Durée de session", "text": "Gamme 100 : moins d'1 h. Gamme 500 : jusqu'à 2 h. Gamme 900 : jusqu'à 3 h." },
+        { "title": "Col de la cagoule", "text": "Finition pensée contre les irritations. Pour les longues sessions, un top UV dessous ou de la vaseline sur les zones de frottement aident." },
+        { "title": "Multi-sports", "text": "Aussi pour le kitesurf, la planche à voile, le wakeboard, le ski nautique, le longe-côte et le SUP." },
+        { "title": "Poche à clé", "text": "Dans le panneau frontal, sous le zip." }
+      ],
+      "specs": [
+        { "label": "Niveau de pratique", "value": "Expert" },
+        { "label": "Épaisseur", "value": "5/4 mm" },
+        { "label": "Température de l'eau", "value": "7 à 12 °C" },
+        { "label": "Durée de session", "value": "Jusqu'à 3 h" },
+        { "label": "Fermeture", "value": "Zip poitrine" },
+        { "label": "Cagoule", "value": "Intégrée" },
+        { "label": "Coutures", "value": "Collées-cousues, galonnées" },
+        { "label": "Renforts", "value": "Entrejambe, genoux, bas de jambes, poignets" },
+        { "label": "Étanchéité", "value": "Semi-étanche" },
+        { "label": "Anti-UV", "value": "Oui" }
+      ],
+      "composition": [
+        { "part": "Mousse", "materials": [{ "name": "Caoutchouc", "percent": 100 }] },
+        { "part": "Couche extérieure", "materials": [{ "name": "Polyamide", "percent": 84 }, { "name": "Élasthanne", "percent": 16 }] },
+        { "part": "Couche intérieure", "materials": [{ "name": "Polyester", "percent": 51 }, { "name": "Polyamide", "percent": 43 }, { "name": "Élasthanne", "percent": 6 }] }
+      ],
+      "care": {
+        "storage": "Endroit sec et aéré, loin des sources de chaleur. Ne pas la faire sécher en plein soleil.",
+        "washing": "Rincer à l'eau claire après usage. Lavage à la main, 40 °C max. Ni machine, ni sèche-linge, ni repassage, ni nettoyage à sec, ni javel."
+      },
+      "precautions": "Conçue pour une eau entre 7 et 12 °C, sessions jusqu'à 3 h.",
+      "warranty": "2 ans",
+      "returns": "Retours et échanges jusqu'à 365 jours (Compte Fidélité)",
+      "waterTempC": { "min": 7, "max": 12 },
+      "riderWeightKg": null,
+      "naturalShare": null,
+      "relatedIds": ["chaussons-yulex-3mm", "planche-mid-length-7-4", "wax-eau-froide"]
+    },
+    {
+      "id": "aileron-weed-powerbox",
+      "ref": "4262365596178",
+      "name": "Aileron Weed Powerbox",
+      "shortName": "Aileron Weed 36 cm",
+      "brand": "GUNSAILS",
+      "seller": "GUNSAILS (vendeur partenaire)",
+      "url": "https://www.decathlon.fr/p/mp/aileron-weed-powerbox/1dc8a13a-836a-4e30-9e44-9fd5f73469d2/c10",
+      "image": "https://contents.mediadecathlon.com/m23972672/k$75e9bd73f101f3e7a842b163dfe28788/picture.jpg",
+      "breadcrumb": ["Windsurf", "Accessoires Windsurf", "Ailerons Windsurf"],
+      "kind": "fin",
+      "complexity": "technical",
+      "levels": [],
+      "price": { "current": 115, "initial": null, "unitPrice": null, "promo": null },
+      "rating": null,
+      "availability": "En stock, exclusivement en ligne",
+      "colors": [{ "name": "gris vert", "image": null }],
+      "sizes": ["360 mm"],
+      "sizeAdvice": null,
+      "tagline": "Un aileron de freeride qui ne s'accroche pas aux algues, pour naviguer vite et stable dans les zones peu profondes et herbeuses.",
+      "benefits": [
+        { "title": "Profil anti-algues", "text": "Son rake très prononcé limite l'accroche des algues et des herbiers." },
+        { "title": "Forme large", "text": "Portance précoce et glisse stable, même à haute vitesse." },
+        { "title": "Écoulement maîtrisé", "text": "Le profil réduit les turbulences pour une glisse fluide." },
+        { "title": "Construction G10", "text": "Matériau rigide : transmission directe de la puissance, grande durabilité." }
+      ],
+      "highlights": [],
+      "details": [
+        { "title": "Programme", "text": "Freeride sur plans d'eau plats, peu profonds, riches en algues ou en herbiers." }
+      ],
+      "specs": [
+        { "label": "Boîtier", "value": "Power Box" },
+        { "label": "Hauteur", "value": "36 cm" },
+        { "label": "Configuration", "value": "Single" },
+        { "label": "Matériau", "value": "G10" },
+        { "label": "Bord", "value": "Rigide" },
+        { "label": "Housse", "value": "Housse souple incluse" },
+        { "label": "Code EAN", "value": "4262365596178" }
+      ],
+      "composition": [],
+      "care": { "storage": null, "washing": null },
+      "precautions": null,
+      "warranty": null,
+      "returns": "Retours jusqu'à 30 jours chez le vendeur partenaire",
+      "waterTempC": null,
+      "riderWeightKg": null,
+      "naturalShare": null,
+      "relatedIds": []
+    },
+    {
+      "id": "chaussons-yulex-3mm",
+      "ref": "8767222",
+      "name": "Chaussons de surf caoutchouc naturel Yulex 3 mm, 900 noir",
+      "shortName": "Chaussons Yulex 3 mm",
+      "brand": "DECATHLON",
+      "seller": "Decathlon",
+      "url": "https://www.decathlon.fr/p/chaussons-de-surf-caoutchouc-naturel-yulex-3mm-900-noir/334963/c382m8767222",
+      "image": "https://contents.mediadecathlon.com/p2728804/k$64be0a0d5b4af7999731d327d2915c9a/picture.jpg",
+      "breadcrumb": ["Triathlon", "Néoprène", "Chaussons néoprène"],
+      "kind": "booties",
+      "complexity": "intermediate",
+      "levels": ["confirmé", "expert"],
+      "price": { "current": 34.99, "initial": 44.99, "unitPrice": null, "promo": "Du 12/10/2026 au 08/12/2026" },
+      "rating": { "average": 4.49, "count": 51 },
+      "availability": "En stock",
+      "colors": [{ "name": "noir fumé", "image": null }],
+      "sizes": ["36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46"],
+      "sizeAdvice": "Prends ta pointure habituelle. Ils se portent très ajustés : un peu serrés à sec, c'est normal, et ils ne prendront pas l'eau.",
+      "tagline": "Des chaussons de 3 mm pour une eau entre 12 et 17 °C, en Yulex à 85 % de caoutchouc naturel : adhérence, stabilité et sensibilité.",
+      "benefits": [
+        { "title": "Sensibilité", "text": "Semelle fine et flexible pour bien sentir la planche." },
+        { "title": "Adhérence", "text": "Semelle antidérapante." },
+        { "title": "Stabilité", "text": "Scratch à la cheville et gros orteil séparé." },
+        { "title": "Facile à enfiler", "text": "Tirette au talon." }
+      ],
+      "highlights": [
+        { "title": "Maintien et précision", "text": "Gros orteil séparé et scratch cheville : le pied ne glisse pas." },
+        { "title": "Caoutchouc naturel", "text": "Une mousse à 85 % de caoutchouc naturel (Yulex), alternative au néoprène." }
+      ],
+      "details": [
+        { "title": "Matériaux", "text": "85 % de caoutchouc naturel (Yulex), doublé textile synthétique contre l'usure. Épaisseur 3 mm." },
+        { "title": "Assemblage étanche", "text": "Coutures borgnes cousues et collées, sans fil à l'intérieur ; patchs de renfort aux points sensibles." },
+        { "title": "Entretien malin", "text": "Rince-les, roule le haut vers le bas et suspends-les à l'envers. Odeur tenace : une cuillère à café de bicarbonate avant le rinçage." }
+      ],
+      "specs": [
+        { "label": "Niveau de pratique", "value": "Confirmé, expert" },
+        { "label": "Épaisseur", "value": "3 mm" },
+        { "label": "Température de l'eau", "value": "12 à 17 °C" },
+        { "label": "Matière principale", "value": "Caoutchouc naturel (Yulex)" },
+        { "label": "Fermeture", "value": "Sans zip, scratch cheville" },
+        { "label": "Renforts", "value": "Talons, pointes, malléoles" },
+        { "label": "Étanchéité", "value": "Semi-étanche" }
+      ],
+      "composition": [
+        { "part": "Noyau en mousse", "materials": [{ "name": "Latex de caoutchouc naturel", "percent": 85 }, { "name": "Caoutchouc", "percent": 15 }] },
+        { "part": "Semelle", "materials": [{ "name": "Caoutchouc sec", "percent": 100 }] },
+        { "part": "Extérieur", "materials": [{ "name": "Polyamide", "percent": 83 }, { "name": "Élasthanne", "percent": 17 }] },
+        { "part": "Intérieur", "materials": [{ "name": "Polyester", "percent": 53 }, { "name": "Polyamide", "percent": 47 }] }
+      ],
+      "care": {
+        "storage": "Endroit sec et aéré, loin des sources de chaleur. Pas de séchage en plein soleil, pour préserver le Yulex.",
+        "washing": "Rincer à l'eau claire après usage. Lavage à la main, 40 °C max. Ni machine, ni sèche-linge, ni repassage, ni nettoyage à sec, ni javel."
+      },
+      "precautions": "Conçus pour une eau entre 12 et 17 °C.",
+      "warranty": "2 ans",
+      "returns": "Retours et échanges jusqu'à 365 jours (Compte Fidélité)",
+      "waterTempC": { "min": 12, "max": 17 },
+      "riderWeightKg": null,
+      "naturalShare": { "percent": 85, "label": "de caoutchouc naturel dans la mousse" },
+      "relatedIds": ["combinaison-900-5-4-cagoule", "planche-mid-length-7-4"]
+    }
+  ]
+}
